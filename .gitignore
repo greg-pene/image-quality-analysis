@@ -1,0 +1,17 @@
+# Weights — downloaded/converted automatically on first run
+weights/
+
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+.venv/
+venv/
+dist/
+build/
+
+# OS
+.DS_Store
+
+# Claude
+.claude/

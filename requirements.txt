@@ -1,0 +1,7 @@
+torch>=2.0
+torchvision>=0.15
+Pillow>=9.0
+h5py>=3.0
+fastapi>=0.100
+uvicorn[standard]>=0.23
+python-multipart>=0.0.6
